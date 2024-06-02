@@ -1,4 +1,5 @@
-# This task is pointed towards the data processing code in the (P1) project.
+This task is pointed towards the data processing code in the (P1) project.
+
 def load_data(ticker, n_steps=50, scale=True, shuffle=True, lookup_step=1, split_by_date=True,
                 test_size=0.2, feature_columns=['adjclose', 'volume', 'open', 'high', 'low']):
     """
