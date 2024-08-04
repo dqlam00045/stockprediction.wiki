@@ -1,6 +1,6 @@
-## Creating a chart to visualize stock price
+# Creating a chart to visualize stock price
 
-plot_candlestick function:
+## plot_candlestick function:
 
 Purpose: This function creates and displays an interactive candlestick chart using Plotly.
 
@@ -13,7 +13,8 @@ go.Candlestick creates a candlestick trace using the provided data columns.
 fig.update_layout configures the layout of the plot, including the title, axis labels, and visibility of the range slider.
 fig.show() displays the interactive chart
 
-plot_boxplot:
+## plot_boxplot:
+
 Purpose: This function creates and displays a static boxplot chart using Matplotlib.
 
 Parameters:
