@@ -1,6 +1,6 @@
-## This task introduces the model into the code with the create_model function:
+# This task introduces the model into the code with the create_model function:
 
-Parameters:
+## Parameters:
 
 input_shape: A tuple representing the shape of the input data (e.g., (timesteps, features)).
 
@@ -23,7 +23,7 @@ loss: The loss function to use during training (default is 'mean_squared_error')
 optimizer: The optimizer to use during training (default is 'adam').
 
 
-Layer addition loop:
+## Layer addition loop:
 
 This loop iterates through the layer_config list and adds layers to the model based on the specified configuration.
 
@@ -35,11 +35,11 @@ If the layer type is 'RNN', a SimpleRNN layer is added.
 
 An exception is raised for unsupported layer types.
 
-Dropout Layer:
+## Dropout Layer:
 
 Adds a Dropout layer if the 'dropout' key is present in the configuration dictionary. This helps prevent overfitting by randomly setting a fraction of input units to 0 at each update during training.
 
-Output Layer and Compilation:
+## Output Layer and Compilation:
 
 Adds a Dense output layer with the specified number of units (output_units).
 
